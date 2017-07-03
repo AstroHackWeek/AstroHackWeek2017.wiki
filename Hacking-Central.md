@@ -1,0 +1,27 @@
+Your one stop shop for all your hacking needs.
+
+## Getting Started
+
+* Who are you going to hack with? Here's [the list of your fellow hackers](Participants)
+* What are you going to work on?
+  * Here's [the list of hack ideas](https://docs.google.com/document/d/1oV5BXnA3yaWqCQTPA_CRQsJT0i6m3x8EDatizNuFp-A/edit?usp=sharing)
+  * Here's [the list of community hack ideas for Wednesday afternoon](https://docs.google.com/document/d/1KWzif5kdRnWnnaadEwYWrP-0ZvbPZhck_0XwkqznUCU/edit?usp=sharing)
+* New to hacking? [Read this](The-Hacker's-Guide-to-Hacking)
+
+## Schedule
+
+* Meet every day at **1:30pm**. Sessions begin with a short daily **"stand-up"** - everyone stands up, and takes it in turn to state what they are going to work on, and perhaps what they want to achieve, and then also what their biggest roadblock is. No discussion, just statements - if you can help someone out, remember who they are and go find them later.
+
+* Regroup at **5:30pm** for the day's **wrap-up**: volunteer to present what you've built, if you want, 1 minute each. Your products will need URLs: your notes on the google docs will enable this, at minimum.
+
+* Do not be afraid to hack long into the night: it's expensive to travel to Seattle, so make sure you get your money's worth.
+
+* **[Breakouts](Breakouts)** will happen during the hack sessions - these are informal discussions/tutorials that will be organized as we go, via whiteboard. Let Daniela know if you want to lead one, or have made a suggestion for one -- and listen out for announcements about breakouts during the afternoon.
+
+* In the final wrap-up on Friday, *everyone presents*. This means you will need to have whatever you want to show logged on the hackpad and/or checked in! And if you just want to say what you got out of the week, that's cool too. Note that Friday's wrap-up is a **celebration** :-)
+
+## Resources
+
+* We'll keep track of all projects in the **[Astro Hack Week 2017 google drive folder](https://drive.google.com/drive/folders/0B6aEB_vh6UB8c2wtN3VHOFdwVzQ?usp=sharing)**. Play around. Each hack should get its own doc: as your hack gets going, make a doc and log your progress. **Be sure to add a link to your doc in the [hack ideas document](https://docs.google.com/document/d/1oV5BXnA3yaWqCQTPA_CRQsJT0i6m3x8EDatizNuFp-A/edit?usp=sharing)!
+
+* Add more resources here.
