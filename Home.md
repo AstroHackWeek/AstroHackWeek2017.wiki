@@ -7,7 +7,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 ### Quick Info
 
 - The workshop will take place Monday - Friday in the Odegaard Undergraduate Library at UW Seattle: [Location](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.656462,-122.310346,15z)
-- Doors open at 8:30am each morning, and we will start the morning sessions at **9:00am sharp.**
+- Doors open at 8:30am, and we will start the morning sessions at **9:00am sharp.**
 - The schedule for Astro Hack Week 2017 can be found on the website: [Schedule](http://astrohackweek.org/#three)
 - Lunch and snacks will be provided each day, except for lunch on Wednesday.
 - Wednesday afternoon and evening we will be at Galvanize in Pioneer Square for hacking (Details TBA).
@@ -21,7 +21,7 @@ If you are registered for the hack week, please take a minute to do the followin
 
 - Add your name to the [Participants List](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Participants) page here on the wiki
 - Have an idea for a project to collaborate on? Add your ideas to the hack ideas documents in [this folder](https://drive.google.com/drive/folders/0B6aEB_vh6UB8c2wtN3VHOFdwVzQ?usp=sharing).
-- New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2016/wiki/Hacking-Central)
+- New to hacking? There's some guidance [here](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Hacking-Central)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Breakouts) page
 - Interested in Seattle night life? Add an idea to the [Evening Outings](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Evening-Outing-Ideas) page
 - Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
