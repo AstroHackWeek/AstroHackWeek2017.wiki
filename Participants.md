@@ -3,4 +3,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 ## Astro Hack Week 2017 Participant List
 [Daniela Huppenkothen](http://huppenkothen.org) (New York University) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/dhuppenkothen/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/Tiana_Athriel/)
 
-[Meredith Rawls](http://faculty.washington.edu/mrawls/) (University of Washington) [![github icon] (http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mrawls/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/merrdiff/)
+[Meredith Rawls](http://faculty.washington.edu/mrawls/) (University of Washington) [![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/mrawls/) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](https://twitter.com/merrdiff/)
