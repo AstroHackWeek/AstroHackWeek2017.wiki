@@ -8,7 +8,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 
 - The workshop will take place Monday - Friday in the Odegaard Undergraduate Library at UW Seattle: [Location](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.656462,-122.310346,15z)
 - Doors open at 8:30am, and we will start the morning sessions at **9:00am sharp**
-- The schedule for Astro Hack Week 2017 can be found on the website: [Schedule](http://astrohackweek.org/#three)
+- The schedule for Astro Hack Week 2017 can be found [here](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Detailed-Schedule)
 - Lunch and snacks will be provided each day, except for lunch on Wednesday
 - Wednesday afternoon and evening we will be at Galvanize in Pioneer Square for hacking (Details TBA)
 - If you're around on Sunday evening, Aug 27, we will have an informal meetup (Location TBA)
