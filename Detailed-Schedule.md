@@ -5,40 +5,40 @@ Here are more details about the schedule for Astro Hack Week. Please be aware th
 Doors open daily at **8:30am**. Food and drink are not allowed in the UW classroom, so please plan for breakfast on your own before 9am. We will serve coffee each day during breaks at 10:30am and 3pm, and will provide lunch daily (except Wednesday) at 12:30pm. An evening reception open to the local astronomy and hacking community with drinks and light snacks will be held on Monday evening, and we will provide pizza for dinner on Wednesday at Galvanize. Any snacks and meals not mentioned are on your own.
 
 ## Monday Aug 28
-* 8:30 Registration opens
-* 9:00 Welcome (by OC) + quick intros (name, what to teach + what to learn)
-* 9:30-10:30, Machine Learning (by David Hogg and Adrian Price-Whelan)
+* **8:30**: Registration opens
+* **9:00**: Welcome (by OC) + quick intros (name, what to teach + what to learn)
+* **9:30-10:30**: Machine Learning (by David Hogg and Adrian Price-Whelan)
 * Coffee break
-* 11:00-12:30, Machine Learning continued
+* **11:00-12:30**: Machine Learning continued
 * Lunch 
-* 1:30-2:00: hack pitches
-* 2:00-6:00, Breakout sessions TBD, open hacking
-* Evening, Reception at UW eScience
+* **1:30-2:00**: Haack pitches
+* **2:00-6:00**: Breakout sessions TBD, open hacking
+* **Evening**: Reception at UW eScience
 
 ## Tuesday Aug 29
-* 9-10:30, Bayesian Statistics (by Jake VanderPlas + Boris Leistedt)
+* **9:00-10:30**: Bayesian Statistics (by Jake VanderPlas + Boris Leistedt)
 * Coffee Break
-* 11-11:30, Bayesian Statistics continued
-* 11:30-12:30, Google Cloud Platform introduction (by Amy Unruh)
+* **11:00-11:30**: Bayesian Statistics continued
+* **11:30-12:30**: Google Cloud Platform introduction (by Amy Unruh)
 * Lunch 
-* 1:30-6, 45 min breakout session on Google Cloud Platform (Amy Unruh), open hacking
+* **1:30-6:00**: 45 min breakout session on Google Cloud Platform (Amy Unruh), open hacking
 
 ## Wednesday Aug 30
-* 9-10:30, Building and contributing to open source software projects (by Erik Tollerud and Brigitta Sipocz)
+* **9:00-10:30**: Building and contributing to open source software projects (by Erik Tollerud and Brigitta Sipocz)
 * Coffee break
-* 11-11:30, Open source software projects continued
-* 11:30-11:35, Intro to community hacking (Meredith Rawls)
+* **11:00-11:30**: Open source software projects continued
+* **11:30-11:35**: Intro to community hacking (Meredith Rawls)
 * Lunch on your own as we move to Galvanize in Pioneer Square
-* 1:00-6, Community hacking at Galvanize (begin with pitches)
-* Evening, pizza dinner followed by public talk at Galvanize (speaker TBD)
+* **1:00-6:00**: Community hacking at Galvanize (begin with pitches)
+* Evening: pizza dinner followed by public talk at Galvanize (speaker TBD)
 
 ## Thursday Aug 31
-* 9-10:30, Data visualization (by Daniela Huppenkothen and James Davenport)
+* **9:00-10:30**: Data visualization (by Daniela Huppenkothen and James Davenport)
 * Coffee break
-* 11-12:30, Data visualization continued
+* **11:00-12:30**: Data visualization continued
 * Lunch 
-* 1:30-6, 45 min breakout session on TensorFlow (pending Amy Unruh’s availability), open hacking
+* **1:30-6:00**: 45 min breakout session on TensorFlow (pending Amy Unruh’s availability), open hacking
 
 ## Friday Sep 1
-* Open hacking all day - finish the things you haven’t finished yet!
+* **Open hacking all day** - finish the things you haven’t finished yet!
 * Near the end of the day, everyone will present a slide they contribute to a communal Google Slides presentation about their accomplishments during the week
