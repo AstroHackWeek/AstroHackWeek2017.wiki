@@ -2,7 +2,8 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 
 ### Breakout ideas:
 
-Add your idea here!
+* Collaborative document editing with Authorea and/or Overleaf - bring your half-written paper that you're tired of emailing back and forth or just come see a casual demo of how to make the most out of these tools **Meredith Rawls**
+
 
 ### Previous years' breakouts:
 
