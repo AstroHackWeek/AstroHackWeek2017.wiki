@@ -12,4 +12,5 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Ben Nelson (Northwestern University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/benelson) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/exobenelson/)
 * [Lee, Chien-Hsiu](https://subarutelescope.org/staff/leech/index.html) (Subaru Telescope, NAOJ) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/lchjoel1031) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/lchjoel1031/)
 * Alexandra Abova-Volkova (Florida Institute of Technology)[![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/klhatteras/)
+* [Jerome de Leon](https://jpdeleon.github.io/) (The University of Tokyo)[![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/jpdeleon)]
 * Your Name Here
