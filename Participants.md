@@ -16,5 +16,5 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Mosè Giordano (University of L'Aquila) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/giordano)
 * Alexandre Boucaud (Paris-Saclay Center for Data Science) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/aboucaud/) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/alxbcd/)
 * Gabor Kovacs (IoA, University of Cambridge) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/kgabor/) 
-* [Ellianna Schwab](https://elliesch.github.io/) (American Museum of Natural History) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/elliesch) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/seethestarsrise/)
+* [Ellianna Schwab](https://elliesch.github.io/) (American Museum of Natural History) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/elliesch)
 * Your Name Here
