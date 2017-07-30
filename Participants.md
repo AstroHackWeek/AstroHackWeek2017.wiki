@@ -19,3 +19,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * [Ellianna Schwab](https://elliesch.github.io/) (American Museum of Natural History) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/elliesch)
 * [Arthur Scardua](http://scardua.me)(Brazilian Center for Physical Research)[![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/isphus1973) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/Scardua_Arthur)
 * Itamar Reis (Tel-Aviv University)
+* Brianna K. Irish (Chaffey Community College)
