@@ -4,6 +4,7 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 
 * Collaborative document editing with Authorea and/or Overleaf - bring your half-written paper that you're tired of emailing back and forth or just come see a casual demo of how to make the most out of these tools **Meredith Rawls**
 
+* Introduction to [Julia](http://julialang.org/) programming language, with a quick overview of the existing astronomical packages.  **Mosè Giordano**
 
 ### Previous years' breakouts:
 
