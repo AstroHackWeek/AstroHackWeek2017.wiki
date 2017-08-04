@@ -21,4 +21,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Itamar Reis (Tel-Aviv University)
 * Brianna K. Irish (Chaffey Community College)[![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/briannairish)
 * Mark kuiack (University of Amsterdam) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/mkuiack)
-* Will Armentrout (West Virginia University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/WillArmentrout) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/WillArmentrout)
+* [Will Armentrout](http://willarmentrout.weebly.com) (West Virginia University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/WillArmentrout) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/WillArmentrout)
