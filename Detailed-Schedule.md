@@ -8,8 +8,8 @@ Doors open daily at **8:30am**. Food and drink are not allowed in the UW classro
 * **7:00pm** for anybody already in town: informal gathering at the [District Lounge](http://www.hoteldeca.com/district-lounge.aspx) at [Hotel Deca](https://www.google.com/maps/place/Hotel+Deca/@47.6615196,-122.3145465,15z/), just a short walk from campus.
 
 ## Monday Aug 28
-* **8:30**: Registration opens
-* **9:00**: Welcome (by OC) + quick intros (name, what to teach + what to learn)
+* **9:00**: Doors open & registration
+* **9:10**: Welcome (by OC) + quick intros (name, what to teach + what to learn)
 * **9:30-10:30**: Machine Learning (by David Hogg and Adrian Price-Whelan)
 * Coffee break
 * **11:00-12:30**: Machine Learning continued
