@@ -16,7 +16,7 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Mosè Giordano (University of L'Aquila) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/giordano)
 * Alexandre Boucaud (Paris-Saclay Center for Data Science) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/aboucaud/) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/alxbcd/)
 * Gabor Kovacs (IoA, University of Cambridge) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/kgabor/) 
-* Camilo Fontecilla (PUC) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/cjfontec/)
+* Camilo Fontecilla (Pontificia Universidad Católica de Chile) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/cjfontec/)
 * [Ellianna Schwab](https://elliesch.github.io/) (American Museum of Natural History) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/elliesch)
 * [Arthur Scardua](http://scardua.me)(Brazilian Center for Physical Research)[![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/isphus1973) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/Scardua_Arthur)
 * Itamar Reis (Tel-Aviv University)
