@@ -28,3 +28,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * [Lauren Anderson](https://www.simonsfoundation.org/flatiron-institute/center-for-computational-astrophysics/center-for-computational-astrophysics-team/lauren-anderson/) (Flatiron Institute)
 * Jennifer Lotz (Space Telescope Science Institute)
 * [David Reiss](https://djreiss.github.io) (University of Washington) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/djreiss)
+* [Avani Gowardhan](http://astro.cornell.edu/~avanig/wordpress/) (Cornell University)
