@@ -9,6 +9,7 @@ For the tutorials, our teachers have asked that you install the following packag
 * astropy
 * matplotlib
 * jupyter and jupyter notebook
+* ipython
 * pillow
 * ipywidgets
 * tensorflow
