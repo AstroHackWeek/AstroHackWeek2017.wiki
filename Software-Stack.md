@@ -7,6 +7,7 @@ For the tutorials, our teachers have asked that you install the following packag
 * scipy
 * scikit-learn
 * astropy
+* h5py
 * matplotlib
 * jupyter and jupyter notebook
 * ipython
@@ -16,7 +17,7 @@ For the tutorials, our teachers have asked that you install the following packag
 If you're installing a new version of Python, we recommend using the [Anaconda distribution](https://www.continuum.io/downloads) - download the Python 3 version and install. Anaconda is a package manager that simplifies installing, updating, and maintaining packages. With Anaconda, you can install most of the required packages with the following command:
 
 ```
-conda install numpy scipy scikit-learn astropy matplotlib jupyter notebook ipython pillow
+conda install numpy scipy scikit-learn astropy matplotlib jupyter notebook ipython pillow h5py
 ```
 
 To install tensorflow, follow the instructions [for your operating system](https://www.tensorflow.org/install).
