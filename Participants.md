@@ -30,3 +30,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * [David Reiss](https://djreiss.github.io) (University of Washington) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/djreiss)
 * [Avani Gowardhan](http://astro.cornell.edu/~avanig/wordpress/) (Cornell University)
 * Siyu He (Carnegie Mellon University/LBNL)
+* [Ivan Ramirez](http://www.tacomacc.edu/home/iramirez/) (Tacoma Community College) [![github icon](https://github.com/astroChasqui)] [![twitter icon](https://twitter.com/astroChasqui)]
