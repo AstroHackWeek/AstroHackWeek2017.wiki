@@ -1,6 +1,6 @@
 # Software Stack
 
-For the tutorials, our teachers have asked that you install the following packages in advance of the workshop:
+For the tutorials, our instructors have asked that you install the following software on the computer you will use in advance of the workshop:
 
 * Python 3
 * numpy
@@ -21,3 +21,10 @@ conda install numpy scipy scikit-learn astropy matplotlib jupyter notebook ipyth
 ```
 
 To install tensorflow, follow the instructions [for your operating system](https://www.tensorflow.org/install).
+Most users can probably just install it via pip with the command
+```
+pip install tensorflow
+```
+but please refer to the tensorflow instructions page to test your installation.
+
+If you have questions or run into problems, don't hesitate to ask for help on Slack!
