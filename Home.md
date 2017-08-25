@@ -6,13 +6,13 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 
 ### Quick Info
 
-- The workshop will take place Monday - Friday in the Odegaard Undergraduate Library at UW Seattle: [Location](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.656462,-122.310346,15z)
-- Doors open at 8:30am, and we will start the morning sessions at **9:00am sharp**
-- The schedule for Astro Hack Week 2017 can be found [here](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Detailed-Schedule)
-- Lunch and snacks will be provided each day, except for lunch on Wednesday
-- Wednesday afternoon and evening we will be at Galvanize in Pioneer Square for hacking (Details TBA)
-- If you're around on Sunday evening, Aug 27, we will have an informal meetup (Location TBA)
-- All participants are expected to agree to and abide by our Code of Conduct (link forthcoming)
+- The workshop will take place Monday through Friday, 9am-6pm, in the [Odegaard Undergraduate Library](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.656462,-122.310346,15z) at UW Seattle. We'll be in [Active Learning Classroom OUGL 136](http://www.lib.washington.edu/ougl/learning-spaces/active-learning-classrooms) on the 1st floor.
+- Doors open at 8:30am, and the morning sessions begin at **9:00am sharp**
+- A detailed [Schedule](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Detailed-Schedule) for Astro Hack Week 2017 is now available
+- Lunch and snacks will be provided each day, except for lunch on Wednesday (we'll feed you dinner on Wednesday instead!)
+- Wednesday afternoon we will be at [Galvanize in Pioneer Square](https://www.galvanize.com/seattle) for hacking, and you're invited to stay for an evening public talk by organizing committee member Lauren Anderson
+- If you're around on Sunday evening, Aug 27, we will have an informal meetup at 7pm (see Schedule for details)
+- All participants are expected to agree to and abide by our [Code of Conduct](http://astrohackweek.org/2017/code-of-conduct.html)
 
 ### More Information
 
