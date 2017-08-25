@@ -14,7 +14,7 @@ Doors open daily at **8:30am**. Food and drink are not allowed in the UW classro
 * Coffee break
 * **11:00-12:30**: Machine Learning continued
 * Lunch 
-* **1:30-2:00**: Haack pitches
+* **1:30-2:00**: Hack pitches
 * **2:00-6:00**: Breakout sessions TBD, open hacking
 * **Evening**: Reception at UW eScience
 
@@ -30,7 +30,7 @@ Doors open daily at **8:30am**. Food and drink are not allowed in the UW classro
 * **9:00-10:30**: Building and contributing to open source software projects (by Erik Tollerud and Brigitta Sipocz)
 * Coffee break
 * **11:00-11:30**: Open source software projects continued
-* **11:30-11:35**: Intro to community hacking (Meredith Rawls)
+* **11:30-11:35**: Intro to community hacking (Meredith Rawls and Sarah Tuttle)
 * Lunch on your own as we move to Galvanize in Pioneer Square
 * **1:00-6:00**: Community hacking at Galvanize (begin with pitches)
 * Evening: pizza dinner followed by public talk at Galvanize (speaker: Lauren Anderson)
