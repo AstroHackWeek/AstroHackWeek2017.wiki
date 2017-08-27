@@ -1,4 +1,4 @@
-* # Detailed Schedule for Astro Hack Week 2017 (Aug 28 - Sep 1)
+# Detailed Schedule for Astro Hack Week 2017 (Aug 28 - Sep 1)
 
 Here are more details about the schedule for Astro Hack Week. Please be aware that some details might still evolve until the start of the workshop.
 
