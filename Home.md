@@ -7,7 +7,7 @@ For more information, see the [Hack Week Website](http://astrohackweek.org/).
 ### Quick Info
 
 - The workshop will take place Monday through Friday, 9am-6pm, in the [Odegaard Undergraduate Library](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.656462,-122.310346,15z) at UW Seattle. We'll be in [Active Learning Classroom OUGL 136](http://www.lib.washington.edu/ougl/learning-spaces/active-learning-classrooms) on the 1st floor.
-- Doors open at 8:30am, and the morning sessions begin at **9:00am sharp**
+- Doors open at 9:00am, and the morning sessions begin as soon as we are all in the room
 - A detailed [Schedule](https://github.com/AstroHackWeek/AstroHackWeek2017/wiki/Detailed-Schedule) for Astro Hack Week 2017 is now available
 - Lunch and snacks will be provided each day, except for lunch on Wednesday (we'll feed you dinner on Wednesday instead!)
 - Wednesday afternoon we will be at [Galvanize in Pioneer Square](https://www.galvanize.com/seattle) for hacking, and you're invited to stay for an evening public talk by organizing committee member Lauren Anderson
