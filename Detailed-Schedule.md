@@ -43,5 +43,5 @@ Doors open daily at **9:00am** sharp. Food and drink are not allowed in the UW c
 * **1:30-6:00**: 45 min breakout session on TensorFlow (pending Amy Unruh’s availability), open hacking
 
 ## Friday Sep 1
-* **Open hacking all day** - finish the things you haven’t finished yet!
-* Near the end of the day, everyone will present a slide they contribute to a communal Google Slides presentation about their accomplishments during the week
+* **9:00 - 4:30**: Open hacking all day** - finish the things you haven’t finished yet!
+* **4:30 - 6:00**: Hack show-and-tell: present a slide in a communal Google Slides presentation about their accomplishments during the week
