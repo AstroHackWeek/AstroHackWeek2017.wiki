@@ -34,3 +34,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Dan Sholler (University of California, Berkeley)
 * [Keith Hawkins](http://user.astro.columbia.edu/~khawkins/) (Columbia University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/keithhawkins) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/Galactichawk)
 * Kaisey Mandel (Harvard-Smithsonian CfA)
+* Amy Unruh (Google Cloud Platform) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/amygdala/) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/amygdala/)
