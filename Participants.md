@@ -33,3 +33,4 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * [Ivan Ramirez](http://www.tacomacc.edu/home/iramirez/) (Tacoma Community College) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/astroChasqui) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/astroChasqui)
 * Dan Sholler (University of California, Berkeley)
 * [Keith Hawkins](http://user.astro.columbia.edu/~khawkins/) (Columbia University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/keithhawkins) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/Galactichawk)
+* Kaisey Mandel (Harvard-Smithsonian CfA)
