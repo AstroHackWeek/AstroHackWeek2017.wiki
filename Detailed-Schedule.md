@@ -2,7 +2,7 @@
 
 Here are more details about the schedule for Astro Hack Week. Please be aware that some details might still evolve until the start of the workshop.
 
-Doors open daily at **9:00am** sharp. Food and drink are not allowed in the UW classroom, so please plan for breakfast on your own before 9am. We will serve coffee each day during breaks at 10:30am and 3pm, and will provide lunch daily (except Wednesday) at 12:30pm. An evening reception open to the local astronomy and hacking community with drinks and light snacks will be held on Monday evening, and we will provide pizza for dinner on Wednesday at Galvanize. Any snacks and meals not mentioned are on your own.
+Doors open daily at **9:00am** sharp. Food and drink are not allowed in the UW classroom, so please plan for breakfast on your own before 9am. We will serve coffee each day during breaks at 10:30am, and will provide lunch daily (except Wednesday) at 12:30pm. An evening reception open to the local astronomy and hacking community with drinks and light snacks will be held on Monday evening, and we will provide pizza for dinner on Wednesday at Galvanize. Any snacks and meals not mentioned are on your own.
 
 ## Sunday Aug 27 (optional)
 * **7:00pm** for anybody already in town: informal gathering at the [District Lounge](http://www.hoteldeca.com/district-lounge.aspx) at [Hotel Deca](https://www.google.com/maps/place/Hotel+Deca/@47.6615196,-122.3145465,15z/), just a short walk from campus.
