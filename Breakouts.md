@@ -6,6 +6,10 @@ Are you an expert on a topic that we're not covering in the morning sessions? Wo
 
 * Introduction to [Julia](http://julialang.org/) programming language, with a quick overview of the existing astronomical packages.  **Mosè Giordano**
 
+* Advanced Bayesian inference methods: Large hierarchical models, graphical representation, and high-dimensional parameter inference with hybrid sampling (Gibbs, HMC, etc). Could become a tutorial on the Stan software package. Could also before a deep learning tutorial.  **Boris Leistedt**
+
+* Gaussian processes for regression and emulation. **Boris Leistedt**
+
 ### Previous years' breakouts:
 
 Here are some of the breakouts that happened at the previous Astro Hack Weeks.
