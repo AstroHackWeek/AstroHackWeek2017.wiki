@@ -33,7 +33,8 @@ Doors open daily at **9:00am** sharp. Food and drink are not allowed in the UW c
 * **11:30-11:35**: Intro to community hacking (Meredith Rawls and Sarah Tuttle)
 * Lunch on your own as we move to Galvanize in Pioneer Square
 * **1:00-6:00**: Community hacking at Galvanize (begin with pitches)
-* Evening: pizza dinner followed by public talk at Galvanize (speaker: Lauren Anderson)
+* Evening: pizza dinner
+* 7:00pm: [public talk](https://www.meetup.com/Seattle-Data-Science/events/242628634/) at Galvanize (speaker: Lauren Anderson)
 
 ## Thursday Aug 31
 * **9:00-10:30**: Data visualization (by Daniela Huppenkothen and James Davenport)
