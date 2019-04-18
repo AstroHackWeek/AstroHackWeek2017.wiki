@@ -24,7 +24,7 @@ We currently have about 50 confirmed participants: we've asked each confirmed at
 * Mark kuiack (University of Amsterdam) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/mkuiack)
 * [Will Armentrout](http://willarmentrout.weebly.com) (West Virginia University) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/WillArmentrout) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/WillArmentrout)
 * [Rohan Pattnaik](https://rohanp11.github.io) (International Institute of Information Technology- Bhubaneswar) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/rohanp11)
-* [Sara Zahoor] (https://github.com/SaraZahoor) (National University of Science and Technology, Islamabad)[![github icon]
+* [Sara Zahoor] (https://github.com/SaraZahoor) (National University of Science and Technology, Islamabad)
 * [Victoria DiTomasso](https://www.linkedin.com/in/victoriaditomasso/) (CUNY Hunter College) [![github icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/github.png)](https://github.com/vditomasso) [![twitter icon](https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/png/22/twitter.png)](https://twitter.com/victoriadi2MASS)  
 * [Lauren Anderson](https://www.simonsfoundation.org/flatiron-institute/center-for-computational-astrophysics/center-for-computational-astrophysics-team/lauren-anderson/) (Flatiron Institute)
 * Jennifer Lotz (Space Telescope Science Institute)
